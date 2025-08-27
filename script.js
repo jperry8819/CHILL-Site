@@ -1,0 +1,1 @@
+try{document.getElementById('themeToggle').addEventListener('click',()=>{document.documentElement.classList.toggle('light')});document.getElementById('year').textContent=new Date().getFullYear()}catch(e){}
